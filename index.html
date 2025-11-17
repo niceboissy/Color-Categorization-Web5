@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>색 분석 AI</title>
+  <!-- TensorFlow.js 먼저 불러오기 -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+  <!-- Teachable Machine 라이브러리 -->
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+</head>
+<body>
+  <h1>색 분석 AI</h1>
+  <video id="webcam" autoplay playsinline width="224" height="224"></video>
+  <button onclick="init()">웹캠 분석 시작</button>
+  <div id="result"></div>
+  <script src="script.js"></script>
+</body>
+</html>
